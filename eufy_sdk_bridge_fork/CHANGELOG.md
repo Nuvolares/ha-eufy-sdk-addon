@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.2
+
+- `nvr_extra_media_models` now defaults to `T8172,T8180`: the SoloCam E50 (T8180) paired to an S4 NVR
+  gets live video through the NVR. Without it the camera stayed on "connecting" (P2P session to the NVR
+  timed out). Only new installs get the new default: an existing install keeps its saved value, so add
+  `T8180` there by hand. No bridge change.
+
 ## 1.4.1
 
 - Bridge `5ad228a`: the second try of a battery camera's timed still waits 40 s for a clean picture

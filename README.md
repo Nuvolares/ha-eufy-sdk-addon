@@ -16,7 +16,7 @@ What the fork bridge adds on top of upstream `dev`:
   cameras such as the eufyCam S3 Pro. Pair it with the
   [Nuvolares/ha-eufy-sdk](https://github.com/Nuvolares/ha-eufy-sdk) integration, whose **Live view codec**
   option uses it.
-- **More cameras through an S4 NVR**: option `nvr_extra_media_models` (default `T8172`, eufyCam S4).
+- **More cameras through an S4 NVR**: option `nvr_extra_media_models` (default `T8172,T8180`: eufyCam S4, SoloCam E50).
   Experimental.
 
 ## Versioning

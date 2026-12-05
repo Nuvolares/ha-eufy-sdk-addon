@@ -44,7 +44,7 @@ clip_ms="$(jq -r '.clip_settle_ms // empty' "$OPTS")"
 # [fork] Read the bool as-is: jq's `//` treats false as missing, so `.go2rtc_enable // true` never saw false.
 [ "$(jq -r '.go2rtc_enable' "$OPTS")" = "false" ] && export GO2RTC_ENABLE=0
 # [fork] More cameras through the NVR (empty = the SDK's own list), and the on-demand H.264 twins.
-# A cleared optional field is dropped from options.json, so a missing key means "none" (default T8172 is
+# A cleared optional field is dropped from options.json, so a missing key means "none" (default T8172,T8180 is
 # filled in by the Supervisor from config.yaml on install).
 export NVR_EXTRA_MEDIA_MODELS="$(jq -r '.nvr_extra_media_models // ""' "$OPTS")"
 export POWER_MAINS_MODELS="$(jq -r '.mains_powered_models // ""' "$OPTS")"

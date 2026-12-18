@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.7
+
+- Bridge `5509994`: the eufyCam S4's second (PTZ) lens is back as its own camera. After the S4 was
+  re-paired, the NVR sends only the main lens instead of both lenses stitched into one picture.
+- New option `nvr_dual_lens_models` (default `T8172`): models whose second lens gets its own camera.
+
 ## 1.4.6
 
 - Bridge `12b2cc8`: "Take screenshot" waits up to 55 s on its first try (it gave up after 20 s,

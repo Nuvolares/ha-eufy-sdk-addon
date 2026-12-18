@@ -48,9 +48,14 @@ clip_ms="$(jq -r '.clip_settle_ms // empty' "$OPTS")"
 # filled in by the Supervisor from config.yaml on install).
 export NVR_EXTRA_MEDIA_MODELS="$(jq -r '.nvr_extra_media_models // ""' "$OPTS")"
 export POWER_MAINS_MODELS="$(jq -r '.mains_powered_models // ""' "$OPTS")"
+# Second lens as its own view. An install from before this option has no key: leave the variable unset,
+# so the bridge uses its default (T8172). A cleared field is dropped from options.json the same way.
+if jq -e 'has("nvr_dual_lens_models")' "$OPTS" >/dev/null; then
+  export NVR_DUAL_LENS_MODELS="$(jq -r '.nvr_dual_lens_models' "$OPTS")"
+fi
 [ "$(jq -r '.h264_twin' "$OPTS")" = "false" ] && export GO2RTC_H264=0
 export GO2RTC_H264_WIDTH="$(jq -r '.h264_width // 1920' "$OPTS")"
-echo "[addon] fork: NVR extra media models='${NVR_EXTRA_MEDIA_MODELS}', mains-powered '${POWER_MAINS_MODELS}', H.264 twins ${GO2RTC_H264:-on} (width ${GO2RTC_H264_WIDTH})"
+echo "[addon] fork: NVR extra media models='${NVR_EXTRA_MEDIA_MODELS}', second lens for '${NVR_DUAL_LENS_MODELS-T8172 (default)}', mains-powered '${POWER_MAINS_MODELS}', H.264 twins ${GO2RTC_H264:-on} (width ${GO2RTC_H264_WIDTH})"
 
 # Optional Anker Solix (a SEPARATE Anker account from eufy). Empty email/password ⇒ Solix stays off
 # (the bridge enables it only when BOTH are set). Empty country ⇒ the bridge falls back to EUFY_COUNTRY.

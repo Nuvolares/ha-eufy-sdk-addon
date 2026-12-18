@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.3
+
+- Bridge `b8b35a9`: "Take screenshot" gets a second, longer try (40 s keyframe wait) when the first
+  times out. A camera slow to wake behind the NVR, such as the SoloCam S340, kept its old picture before.
+
 ## 1.4.2
 
 - `nvr_extra_media_models` now defaults to `T8172,T8180`: the SoloCam E50 (T8180) paired to an S4 NVR

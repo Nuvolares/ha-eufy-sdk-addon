@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.6
+
+- Bridge `12b2cc8`: "Take screenshot" waits up to 55 s on its first try (it gave up after 20 s,
+  before a camera behind the NVR had finished waking), and tries a second time only when a quick failure
+  leaves time, all within the 75 s Home Assistant waits for the button.
+
 ## 1.4.5
 
 - Bridge `75fc918`: cameras behind the NVR get 45 s (was 20 s) to send their first live frame. A

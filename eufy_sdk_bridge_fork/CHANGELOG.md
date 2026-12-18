@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.4
+
+- 1.4.3 still built bridge `5ad228a`: `build.yaml` kept the old `BRIDGE_REF`, and the Supervisor builds
+  with it. Both pins now name `b8b35a9`, so "Take screenshot" really gets its second try.
+
 ## 1.4.3
 
 - Bridge `b8b35a9`: "Take screenshot" gets a second, longer try (40 s keyframe wait) when the first

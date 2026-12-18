@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.5
+
+- Bridge `75fc918`: cameras behind the NVR get 45 s (was 20 s) to send their first live frame. A
+  battery camera woken through the NVR in the cold often needed longer, so "Take screenshot" did
+  nothing and live view could fail. Change it with the `NVR_WARM_TIMEOUT_MS` environment variable.
+
 ## 1.4.4
 
 - 1.4.3 still built bridge `5ad228a`: `build.yaml` kept the old `BRIDGE_REF`, and the Supervisor builds

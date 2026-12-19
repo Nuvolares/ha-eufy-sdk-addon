@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.8
+
+- Bridge `93b646a`: camera sirens work behind the NVR S4. The SDK sent the siren command as a raw P2P
+  message that the NVR's portal channel refuses ("p2p-int-string is not routable"), so no siren sounded.
+  It now uses the portal form the SDK already uses behind a HomeBase S1 Pro.
+
 ## 1.4.7
 
 - Bridge `5509994`: the eufyCam S4's second (PTZ) lens is back as its own camera. After the S4 was

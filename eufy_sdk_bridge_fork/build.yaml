@@ -5,7 +5,7 @@
 # To move the bridge: change BRIDGE_REF here AND in the Dockerfile, then bump the add-on version.
 args:
   BRIDGE_REPO: Nuvolares/ha-eufy-sdk-bridge
-  BRIDGE_REF: 5509994491d5fab92e58ed365b59fc631bb5791b
+  BRIDGE_REF: 93b646a438b62e3c260f4dac463d7e30e5e32b10
   SDK_DIST_TAG: 0.6.0-beta.72
 labels:
   org.opencontainers.image.source: "https://github.com/Nuvolares/ha-eufy-sdk-addon"

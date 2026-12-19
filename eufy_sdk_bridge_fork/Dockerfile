@@ -14,7 +14,7 @@ FROM node:24-alpine
 ARG BUILD_ARCH
 ARG GO2RTC_VERSION=1.9.9
 ARG BRIDGE_REPO=Nuvolares/ha-eufy-sdk-bridge
-ARG BRIDGE_REF=5509994491d5fab92e58ed365b59fc631bb5791b
+ARG BRIDGE_REF=93b646a438b62e3c260f4dac463d7e30e5e32b10
 ARG SDK_DIST_TAG=0.6.0-beta.72
 
 # ffmpeg: the bridge's live feeds and go2rtc's on-demand H.264 twins. jq + curl: run.sh (options, discovery).
